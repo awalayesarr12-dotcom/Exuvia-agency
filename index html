@@ -1,0 +1,327 @@
+
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="description" content="EXUVIA Agency - Créativité, innovation et solutions digitales.">
+<title>EXUVIA Agency | Créons votre vision</title>
+
+<link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+
+<style>
+:root {
+  --black:#090711;
+  --purple:#873cff;
+  --light:#c9a8ff;
+  --white:#ffffff;
+  --gray:#b8b2c5;
+}
+* {margin:0;padding:0;box-sizing:border-box}
+html {scroll-behavior:smooth}
+body {
+  font-family:Montserrat,sans-serif;
+  background:var(--black);
+  color:white;
+  line-height:1.7;
+}
+a {text-decoration:none;color:inherit}
+.container {width:90%;max-width:1150px;margin:auto}
+header {
+  position:sticky;top:0;z-index:10;
+  background:#090711ed;
+  border-bottom:1px solid #ffffff18;
+  padding:15px 0;
+}
+nav {display:flex;align-items:center;justify-content:space-between;gap:15px}
+.logo {font-size:25px;font-weight:800;letter-spacing:3px}
+.logo span {color:var(--purple)}
+.logo small {display:block;font-size:10px;letter-spacing:6px;color:#c9a8ff}
+.links {display:flex;gap:22px;font-size:12px}
+.links a:hover {color:var(--light)}
+.btn {
+  display:inline-block;background:var(--purple);
+  padding:13px 22px;border-radius:30px;
+  font-weight:700;font-size:12px;
+  transition:.3s;
+}
+.btn:hover {background:#a56bff;transform:translateY(-3px)}
+.hero {
+  min-height:600px;display:grid;
+  grid-template-columns:1.1fr .9fr;
+  align-items:center;gap:40px;padding:70px 0;
+}
+.tag {color:var(--light);letter-spacing:4px;font-size:11px;font-weight:700}
+h1 {font-size:clamp(38px,6vw,68px);line-height:1.15;margin:22px 0}
+h1 span,.purple {color:var(--purple)}
+.hero p {color:var(--gray);max-width:520px;margin-bottom:30px}
+.hero-img {position:relative}
+.hero-img img {
+  width:100%;height:430px;object-fit:cover;
+  border-radius:45% 45% 20px 20px;
+  border:2px solid #873cff;
+  box-shadow:0 0 50px #873cff35;
+}
+.glow {
+  position:absolute;width:180px;height:180px;
+  background:#873cff50;filter:blur(70px);
+  right:0;top:20%;
+}
+section {padding:85px 0}
+.section-title {text-align:center;margin-bottom:45px}
+.section-title h2 {font-size:32px;margin:12px 0}
+.section-title p {color:var(--gray);font-size:13px}
+.cards {
+  display:grid;grid-template-columns:repeat(4,1fr);gap:18px
+}
+.card {
+  background:#151220;padding:25px 20px;
+  border:1px solid #ffffff17;border-radius:17px;
+  transition:.3s;
+}
+.card:hover {border-color:var(--purple);transform:translateY(-6px)}
+.card .symbol {font-size:30px;color:var(--light)}
+.card h3 {font-size:15px;margin:12px 0}
+.card p {font-size:12px;color:var(--gray)}
+.about {
+  display:grid;grid-template-columns:1fr 1fr;
+  gap:45px;align-items:center;
+}
+.about img {
+  width:100%;height:370px;object-fit:cover;
+  border-radius:20px;
+}
+.about p {color:var(--gray);margin:18px 0}
+.values {display:flex;gap:10px;flex-wrap:wrap;margin-top:20px}
+.values span {
+  border:1px solid #873cff;padding:8px 12px;
+  border-radius:25px;font-size:11px;color:var(--light)
+}
+.portfolio-grid {
+  display:grid;grid-template-columns:repeat(3,1fr);gap:20px
+}
+.project {
+  background:#151220;border-radius:16px;overflow:hidden;
+  border:1px solid #ffffff18;
+}
+.project img {width:100%;height:210px;object-fit:cover;display:block}
+.project div {padding:20px}
+.project h3 {font-size:15px}
+.project p {font-size:11px;color:var(--gray)}
+.note {font-size:11px;color:var(--gray);text-align:center;margin-top:22px}
+.steps {
+  display:grid;grid-template-columns:repeat(4,1fr);gap:15px
+}
+.step {padding:20px;border-left:2px solid var(--purple)}
+.step strong {color:var(--light);font-size:24px}
+.step h3 {font-size:14px;margin:10px 0}
+.step p {font-size:12px;color:var(--gray)}
+.contact-box {
+  background:linear-gradient(130deg,#211238,#100b1d);
+  padding:45px 25px;text-align:center;
+  border:1px solid #873cff55;border-radius:22px;
+}
+.contact-box p {color:var(--gray);margin:15px 0 25px}
+.contact-info {margin:20px 0;font-size:13px}
+.contact-info a {color:var(--light)}
+footer {
+  padding:35px 0;text-align:center;
+  border-top:1px solid #ffffff18;
+  color:var(--gray);font-size:11px;
+}
+footer strong {color:white}
+@media(max-width:850px) {
+ .links {gap:10px;font-size:10px}
+ .cards {grid-template-columns:repeat(2,1fr)}
+ .steps {grid-template-columns:repeat(2,1fr)}
+}
+@media(max-width:600px) {
+ nav {flex-wrap:wrap}
+ .links {order:3;width:100%;justify-content:space-between}
+ nav>.btn {padding:9px 12px}
+ .hero,.about {grid-template-columns:1fr}
+ .hero {padding:45px 0}
+ .hero-img img {height:320px}
+ .portfolio-grid {grid-template-columns:1fr}
+ section {padding:60px 0}
+ .section-title h2 {font-size:26px}
+}
+</style>
+</head>
+
+<body>
+
+<header>
+<div class="container">
+<nav>
+<a href="#accueil" class="logo">EXUVIA<span>✧</span><small>AGENCY</small></a>
+<div class="links">
+<a href="#accueil">Accueil</a>
+<a href="#services">Services</a>
+<a href="#apropos">À propos</a>
+<a href="#portfolio">Portfolio</a>
+<a href="#contact">Contact</a>
+</div>
+<a class="btn" href="#contact">Nous contacter</a>
+</nav>
+</div>
+</header>
+
+<main>
+<section class="container hero" id="accueil">
+<div>
+<div class="tag">CRÉER • INNOVER • INSPIRER</div>
+<h1>Votre vision,<br><span>notre créativité,</span><br>votre réussite.</h1>
+<p>EXUVIA Agency, votre partenaire créatif et digital. Nous transformons vos idées en identités visuelles fortes et en expériences digitales modernes.</p>
+<a href="#services" class="btn">Découvrir nos services →</a>
+</div>
+<div class="hero-img">
+<div class="glow"></div>
+<img src="https://images.unsplash.com/photo-1497366754035-f200968a6e72?auto=format&fit=crop&w=900&q=85" alt="Espace de travail créatif">
+</div>
+</section>
+
+<section id="services">
+<div class="container">
+<div class="section-title">
+<div class="tag">CE QUE NOUS FAISONS</div>
+<h2>Nos <span class="purple">services</span></h2>
+<p>Des solutions créatives pour développer votre image.</p>
+</div>
+<div class="cards">
+<div class="card">
+<div class="symbol">✧</div>
+<h3>Création graphique</h3>
+<p>Logos, affiches publicitaires, flyers et supports de communication.</p>
+</div>
+<div class="card">
+<div class="symbol">◈</div>
+<h3>Branding & identité</h3>
+<p>Identité de marque, couleurs, typographies et univers visuel.</p>
+</div>
+<div class="card">
+<div class="symbol">◎</div>
+<h3>Communication digitale</h3>
+<p>Création de contenus et accompagnement sur les réseaux sociaux.</p>
+</div>
+<div class="card">
+<div class="symbol">⌘</div>
+<h3>Développement web</h3>
+<p>Sites vitrines et solutions digitales modernes.</p>
+</div>
+</div>
+</div>
+</section>
+
+<section id="apropos">
+<div class="container about">
+<div>
+<img src="https://images.unsplash.com/photo-1498050108023-c5249f4df085?auto=format&fit=crop&w=900&q=85" alt="Création digitale sur ordinateur">
+</div>
+<div>
+<div class="tag">QUI SOMMES-NOUS ?</div>
+<h2>À propos d'<span class="purple">EXUVIA</span></h2>
+<p>EXUVIA Agency est une agence créative et innovante qui accompagne les marques, entrepreneurs et organisations dans la construction de leur image et de leur présence digitale.</p>
+<p>Notre ambition est de donner vie aux idées à travers la créativité, la stratégie et l'innovation.</p>
+<div class="values">
+<span>Créativité</span>
+<span>Innovation</span>
+<span>Excellence</span>
+<span>Engagement</span>
+</div>
+</div>
+</div>
+</section>
+
+<section id="portfolio">
+<div class="container">
+<div class="section-title">
+<div class="tag">NOS PROJETS</div>
+<h2>Notre <span class="purple">portfolio</span></h2>
+<p>Quelques univers créatifs et concepts de présentation.</p>
+</div>
+<div class="portfolio-grid">
+<div class="project">
+<img src="https://images.unsplash.com/photo-1634942536790-2533f9f4e9c9?auto=format&fit=crop&w=800&q=85" alt="Identité de marque">
+<div>
+<h3>EXUVIA Brand Identity</h3>
+<p>Concept de branding et identité visuelle.</p>
+</div>
+</div>
+<div class="project">
+<img src="https://images.unsplash.com/photo-1558655146-d09347e92766?auto=format&fit=crop&w=800&q=85" alt="Création graphique">
+<div>
+<h3>MEDIAxis Digital Solutions</h3>
+<p>Univers graphique et communication digitale.</p>
+</div>
+</div>
+<div class="project">
+<img src="https://images.unsplash.com/photo-1559028012-481c04fa702d?auto=format&fit=crop&w=800&q=85" alt="Communication digitale">
+<div>
+<h3>Creative Digital Design</h3>
+<p>Concept de campagne et création visuelle.</p>
+</div>
+</div>
+</div>
+<p class="note">Les visuels présentés sont des illustrations de présentation. Ils pourront être remplacés par vos réalisations réelles.</p>
+</div>
+</section>
+
+<section id="methode">
+<div class="container">
+<div class="section-title">
+<div class="tag">NOTRE APPROCHE</div>
+<h2>Notre <span class="purple">méthode</span></h2>
+<p>Un processus simple, structuré et collaboratif.</p>
+</div>
+<div class="steps">
+<div class="step">
+<strong>01</strong>
+<h3>Écouter</h3>
+<p>Comprendre vos besoins et vos objectifs.</p>
+</div>
+<div class="step">
+<strong>02</strong>
+<h3>Concevoir</h3>
+<p>Définir une direction créative.</p>
+</div>
+<div class="step">
+<strong>03</strong>
+<h3>Créer</h3>
+<p>Réaliser vos supports et créations.</p>
+</div>
+<div class="step">
+<strong>04</strong>
+<h3>Livrer</h3>
+<p>Finaliser et vous accompagner.</p>
+</div>
+</div>
+</div>
+</section>
+
+<section id="contact">
+<div class="container">
+<div class="contact-box">
+<div class="tag">DONNONS VIE À VOS IDÉES</div>
+<h2>Un projet en tête ?</h2>
+<p>Parlons ensemble de votre prochain projet créatif.</p>
+<a class="btn" href="https://wa.me/221707816918">Discuter sur WhatsApp →</a>
+<div class="contact-info">
+<p>E-mail : <a href="mailto:exuviagency@gmail.com">exuviagency@gmail.com</a></p>
+<p>Téléphone : <a href="tel:+221707816918">+221 70 781 69 18</a></p>
+</div>
+</div>
+</div>
+</section>
+</main>
+
+<footer>
+<div class="container">
+<strong>EXUVIA AGENCY ✧</strong>
+<p>Créer • Innover • Inspirer</p>
+<p>© 2026 EXUVIA Agency. Tous droits réservés.</p>
+</div>
+</footer>
+
+</body>
+</html>
